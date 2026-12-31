@@ -38,6 +38,7 @@ spelling-ignore-words=
     MPL,
     infocmp,
     natively, ncurses, noqa,
+    ms,
     pragma, printf,
     regex, reimplementation,
     setupterm, stderr, stdout, str,
