@@ -1,6 +1,7 @@
 iterm
 iterm2
 Ansicon
+ansicon
 acsc
 alacritty
 ansi
